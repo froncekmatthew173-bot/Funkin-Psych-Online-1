@@ -84,7 +84,7 @@ class SkinsState extends MusicBeatState {
 	// public static var musicIntro:FlxSound;
 	
 	static var prevConBPM:Float;
-	static var prevConBPMChanges:Array<backend.BPMChangeEvent>;
+	static var prevConBPMChanges:Array<backend.Conductor.BPMChangeEvent>;
 	static var prevConTime:Float;
 
 	var staticMan:FlxSprite;
