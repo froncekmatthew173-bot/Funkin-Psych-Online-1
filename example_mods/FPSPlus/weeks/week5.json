@@ -1,0 +1,13 @@
+{
+	"songs": [
+		["Zombie-Flower", "lily", [255, 153, 204], true, true]
+	],
+	"weekCharacters": ["lily", "bf", "gf"],
+	"weekBackground": "tank",
+	"storyName": "Red Snow",
+	"weekBefore": "week4",
+	"weekName": "Week 5",
+	"startUnlocked": false,
+	"hideStoryMode": false,
+	"hideFreeplay": false
+}

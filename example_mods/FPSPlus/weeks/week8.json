@@ -1,0 +1,13 @@
+{
+	"songs": [
+		["Kickin", "bf", [49, 176, 209], true, true]
+	],
+	"weekCharacters": ["bf-opp", "bf", "gf"],
+	"weekBackground": "",
+	"storyName": "Extra Week",
+	"weekBefore": "tutorial",
+	"weekName": "Week 1",
+	"startUnlocked": true,
+	"hideStoryMode": false,
+	"hideFreeplay": false
+}

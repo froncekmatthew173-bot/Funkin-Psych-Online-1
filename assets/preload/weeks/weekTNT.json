@@ -1,0 +1,18 @@
+{
+    "songs": [
+        ["demoniac", "dad", [146, 113, 253]],
+        ["trigger-happy", "pico", [146, 113, 253]],
+        ["playtime", "mom", [146, 113, 253]]
+    ],
+    "weekCharacters": ["dad", "bf", "gf"],
+    "weekBackground": "stage",
+    "weekBefore": "tutorial",
+    "storyName": "TNT Week",
+    "weekName": "TNT",
+    "freeplayColor": [146, 113, 253],
+    "startUnlocked": true,
+    "hiddenUntilUnlocked": false,
+    "hideStoryMode": false,
+    "hideFreeplay": false,
+    "difficulties": ""
+}

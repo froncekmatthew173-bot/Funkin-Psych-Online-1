@@ -1,0 +1,5 @@
+texture: 'noteSkins/healnote'
+ignoreNote: false
+hitHealth: 0.4
+hitsound: 'heal'
+hitsoundChartEditor: false

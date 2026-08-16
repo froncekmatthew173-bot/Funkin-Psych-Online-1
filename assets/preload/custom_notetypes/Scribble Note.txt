@@ -1,0 +1,8 @@
+texture: 'noteSkins/scribblenote'
+hitHealth: 0
+missHealth: 0.25
+hitCausesMiss: true
+ignoreNote: true
+lowPriority: true
+hitsound: 'paper'
+hitsoundChartEditor: false

@@ -1,0 +1,13 @@
+{
+	"songs": [
+		["Revenant", "spooky", [255, 162, 59], true, true]
+	],
+	"weekCharacters": ["spooky", "bf", "gf"],
+	"weekBackground": "halloween",
+	"storyName": "Spooky Month",
+	"weekBefore": "week1",
+	"weekName": "Week 2",
+	"startUnlocked": false,
+	"hideStoryMode": false,
+	"hideFreeplay": false
+}

@@ -1,0 +1,5 @@
+texture: 'noteSkins/warningnote'
+ignoreNote: false
+earlyHitMult: 1.2
+lateHitMult: 1.2
+hitsoundChartEditor: false

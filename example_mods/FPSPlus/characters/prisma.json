@@ -1,0 +1,53 @@
+{
+	"animations": [
+		{
+			"anim": "idle",
+			"name": "BF idle danceF",
+			"fps": 24,
+			"loop": true,
+			"indices": [],
+			"offsets": [-5, 0]
+		},
+		{
+			"anim": "singUP",
+			"name": "BF NOTE UPF",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [-21, 66]
+		},
+		{
+			"anim": "singRIGHT",
+			"name": "BF NOTE RIGHTF",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [-51, 9]
+		},
+		{
+			"anim": "singLEFT",
+			"name": "BF NOTE LEFTF",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [-7, 3]
+		},
+		{
+			"anim": "singDOWN",
+			"name": "BF NOTE DOWNF",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [-26, -41]
+		}
+	],
+	"image": "characters/bf",
+	"scale": 1,
+	"sing_duration": 4,
+	"healthicon": "prisma",
+	"position": [0, 0],
+	"camera_position": [0, 0],
+	"flip_x": false,
+	"no_antialiasing": false,
+	"healthbar_colors": [158, 245, 237]
+}
