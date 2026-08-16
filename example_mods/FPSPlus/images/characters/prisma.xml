@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="prisma.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="idle 0000" x="2354" y="977" width="212" height="523" frameX="2" frameY="2" frameWidth="481" frameHeight="519"/>
+	<SubTexture name="idle 0001" x="2600" y="0" width="211" height="509" frameX="4" frameY="-6" frameWidth="481" frameHeight="519"/>
+	<SubTexture name="idle 0002" x="2811" y="0" width="213" height="476" frameX="4" frameY="-24" frameWidth="481" frameHeight="519"/>
+	<SubTexture name="idleEnd 0000" x="2811" y="0" width="213" height="476" frameX="4" frameY="-24" frameWidth="481" frameHeight="519"/>
+	<SubTexture name="idleEnd 0001" x="2811" y="0" width="213" height="476" frameX="4" frameY="-24" frameWidth="481" frameHeight="519"/>
+	<SubTexture name="idleEnd 0002" x="2811" y="0" width="213" height="476" frameX="4" frameY="-24" frameWidth="481" frameHeight="519"/>
+	<SubTexture name="singLEFT 0000" x="1365" y="0" width="379" height="475" frameX="-19" frameY="-26" frameWidth="481" frameHeight="519"/>
+	<SubTexture name="singLEFT 0001" x="0" y="999" width="325" height="472" frameX="-9" frameY="-28" frameWidth="481" frameHeight="519"/>
+	<SubTexture name="singLEFT 0002" x="2065" y="472" width="267" height="479" frameX="-14" frameY="-24" frameWidth="481" frameHeight="519"/>
+	<SubTexture name="singDOWN 0000" x="1365" y="475" width="366" height="469" frameX="82" frameY="-29" frameWidth="481" frameHeight="519"/>
+	<SubTexture name="singDOWN 0001" x="1744" y="928" width="318" height="459" frameX="35" frameY="-36" frameWidth="481" frameHeight="519"/>
+	<SubTexture name="singDOWN 0002" x="1744" y="0" width="321" height="465" frameX="-23" frameY="-40" frameWidth="481" frameHeight="519"/>
+	<SubTexture name="singUP 0000" x="0" y="1471" width="312" height="466" frameX="42" frameY="-39" frameWidth="481" frameHeight="519"/>
+	<SubTexture name="singUP 0001" x="429" y="503" width="421" height="474" frameX="69" frameY="-26" frameWidth="481" frameHeight="519"/>
+	<SubTexture name="singUP 0002" x="2354" y="0" width="246" height="490" frameX="-13" frameY="-15" frameWidth="481" frameHeight="519"/>
+	<SubTexture name="singRIGHT 0000" x="675" y="1937" width="222" height="454" frameX="0" frameY="-39" frameWidth="481" frameHeight="519"/>
+	<SubTexture name="singRIGHT 0001" x="2065" y="0" width="289" height="472" frameX="-23" frameY="-28" frameWidth="481" frameHeight="519"/>
+	<SubTexture name="singRIGHT 0002" x="0" y="503" width="429" height="496" frameX="-50" frameY="-17" frameWidth="481" frameHeight="519"/>
+	<SubTexture name="singLEFTEnd 0000" x="2065" y="951" width="266" height="476" frameX="-13" frameY="-25" frameWidth="481" frameHeight="519"/>
+	<SubTexture name="singLEFTEnd 0001" x="247" y="1937" width="214" height="474" frameX="4" frameY="-25" frameWidth="481" frameHeight="519"/>
+	<SubTexture name="singDOWNEnd 0000" x="1744" y="465" width="317" height="463" frameX="-23" frameY="-41" frameWidth="481" frameHeight="519"/>
+	<SubTexture name="singDOWNEnd 0001" x="2811" y="0" width="213" height="476" frameX="4" frameY="-24" frameWidth="481" frameHeight="519"/>
+	<SubTexture name="singUPEnd 0000" x="2065" y="1427" width="247" height="492" frameX="-14" frameY="-14" frameWidth="481" frameHeight="519"/>
+	<SubTexture name="singUPEnd 0001" x="2811" y="476" width="211" height="475" frameX="4" frameY="-26" frameWidth="481" frameHeight="519"/>
+	<SubTexture name="singRIGHTEnd 0000" x="936" y="0" width="429" height="496" frameX="-50" frameY="-17" frameWidth="481" frameHeight="519"/>
+	<SubTexture name="singRIGHTEnd 0001" x="461" y="1937" width="214" height="473" frameX="4" frameY="-27" frameWidth="481" frameHeight="519"/>
+	<SubTexture name="singLEFTmiss 0000" x="661" y="999" width="353" height="424" frameX="29" frameY="-90" frameWidth="481" frameHeight="519"/>
+	<SubTexture name="singLEFTmiss 0001" x="312" y="1471" width="265" height="447" frameX="-12" frameY="-48" frameWidth="481" frameHeight="519"/>
+	<SubTexture name="singDOWNmiss 0000" x="850" y="503" width="437" height="447" frameX="9" frameY="-53" frameWidth="481" frameHeight="519"/>
+	<SubTexture name="singDOWNmiss 0001" x="325" y="999" width="336" height="449" frameX="-28" frameY="-56" frameWidth="481" frameHeight="519"/>
+	<SubTexture name="singRIGHTmiss 0000" x="0" y="0" width="485" height="503" frameX="-25" frameY="-14" frameWidth="481" frameHeight="519"/>
+	<SubTexture name="singRIGHTmiss 0001" x="485" y="0" width="451" height="490" frameX="-21" frameY="-12" frameWidth="481" frameHeight="519"/>
+	<SubTexture name="singUPmiss 0000" x="0" y="1937" width="247" height="477" frameX="-13" frameY="-22" frameWidth="481" frameHeight="519"/>
+	<SubTexture name="singUPmiss 0001" x="2354" y="490" width="243" height="487" frameX="-15" frameY="-14" frameWidth="481" frameHeight="519"/>
+</TextureAtlas>

@@ -1,0 +1,45 @@
+Hurt Note:
+  property:["noteType"]
+  value:"Hurt Note"
+  property:["lowPriority"]
+  value:true
+  property:["missHealth"]
+  value:0.1
+  property:["hitCausesMiss"]
+  value:true
+
+Green Note:
+  property:["noteType"]
+  value:"Green Note"
+  property:["colArray"]
+  value:"green"
+
+Blue Note:
+  property:["noteType"]
+  value:"Blue Note"
+  property:["colArray"]
+  value:"blue"
+
+Purple Note:
+  property:["noteType"]
+  value:"Purple Note"
+  property:["colArray"]
+  value:"purple"
+
+Red Note:
+  property:["noteType"]
+  value:"Red Note"
+  property:["colArray"]
+  value:"red"
+
+GF Sing:
+  property:["noteType"]
+  value:"GF Sing"
+  property:["gfNote"]
+  value:true
+
+Alt Animation:
+  property:["noteType"]
+  value:"Alt Animation"
+  property:["animSuffix"]
+  value:"-alt"

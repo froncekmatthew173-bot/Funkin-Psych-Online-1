@@ -1,0 +1,13 @@
+{
+	"songs": [
+		["Playtime", "mom", [216, 85, 142], true, true]
+	],
+	"weekCharacters": ["mom", "bf", "gf"],
+	"weekBackground": "limo",
+	"storyName": "Mommy Must Murder",
+	"weekBefore": "week3",
+	"weekName": "Week 4",
+	"startUnlocked": false,
+	"hideStoryMode": false,
+	"hideFreeplay": false
+}

@@ -1,0 +1,14 @@
+{
+	"songs": [
+		["Fresnel", "prisma", [158, 245, 237], true, true],
+		["sio2", "prisma", [158, 245, 237], true, true]
+	],
+	"weekCharacters": ["prisma", "bf", "gf"],
+	"weekBackground": "stage",
+	"storyName": "Bonus Songs",
+	"weekBefore": "week6",
+	"weekName": "Week 7",
+	"startUnlocked": false,
+	"hideStoryMode": true,
+	"hideFreeplay": false
+}

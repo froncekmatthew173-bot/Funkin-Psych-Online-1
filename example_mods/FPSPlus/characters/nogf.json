@@ -1,0 +1,21 @@
+{
+	"animations": [
+		{
+			"anim": "idle",
+			"name": "BUMP",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [0, 0]
+		}
+	],
+	"image": "characters/nogf",
+	"scale": 1,
+	"sing_duration": 4,
+	"healthicon": "gf",
+	"position": [0, 0],
+	"camera_position": [0, 0],
+	"flip_x": false,
+	"no_antialiasing": false,
+	"healthbar_colors": [165, 0, 77]
+}

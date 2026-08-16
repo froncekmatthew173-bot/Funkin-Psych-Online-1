@@ -1,0 +1,148 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "oIdle"
+		},
+		{
+			"offsets": [
+				225,
+				77
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "oUp"
+		},
+		{
+			"offsets": [
+				131,
+				-2
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "oLeft"
+		},
+		{
+			"offsets": [
+				-2,
+				-23
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "oRight"
+		},
+		{
+			"offsets": [
+				108,
+				-181
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "oDOwn"
+		},
+		{
+			"offsets": [
+				259,
+				131
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "hit",
+			"indices": [],
+			"name": "oHit"
+		},
+		{
+			"offsets": [
+				233,
+				66
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "dodge",
+			"indices": [],
+			"name": "oDodge"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				116,
+				-5
+			],
+			"anim": "singLEFTmiss",
+			"fps": 24,
+			"name": "oMissLeft",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				225,
+				77
+			],
+			"anim": "singUPmiss",
+			"fps": 24,
+			"name": "oMissUp",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				1,
+				-48
+			],
+			"anim": "singRIGHTmiss",
+			"fps": 24,
+			"name": "oMissRight",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				108,
+				-190
+			],
+			"anim": "singDOWNmiss",
+			"fps": 24,
+			"name": "oMissDown",
+			"indices": []
+		}
+	],
+	"vocals_file": null,
+	"results_character": null,
+	"no_antialiasing": false,
+	"image": "characters/lily",
+	"position": [
+		0,
+		0
+	],
+	"speaker": null,
+	"healthicon": "lily",
+	"flip_x": false,
+	"healthbar_colors": [
+		154,
+		48,
+		0
+	],
+	"camera_position": [
+		320,
+		320
+	],
+	"sing_duration": 4,
+	"dead_character": null,
+	"scale": 1
+}

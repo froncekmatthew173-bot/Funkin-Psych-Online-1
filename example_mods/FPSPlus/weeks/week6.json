@@ -1,0 +1,13 @@
+{
+	"songs": [
+		["Tune-A-Fish", "atlanta", [76, 134, 155], true, true]
+	],
+	"weekCharacters": ["atlanta", "bf", "gf"],
+	"weekBackground": "philly",
+	"storyName": "Hating Simulator ft. Moawling",
+	"weekBefore": "week5",
+	"weekName": "Week 6",
+	"startUnlocked": false,
+	"hideStoryMode": false,
+	"hideFreeplay": false
+}
